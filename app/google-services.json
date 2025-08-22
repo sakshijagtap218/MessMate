@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1041627037926",
+    "project_id": "messmate-1a1ac",
+    "storage_bucket": "messmate-1a1ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041627037926:android:c0505411ee958ca4fd3b27",
+        "android_client_info": {
+          "package_name": "com.sparkstudio.messmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFwgLPomlRb_vClTaBhEnvCluwhpfs1T0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
